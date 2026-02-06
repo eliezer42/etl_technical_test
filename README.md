@@ -12,6 +12,12 @@ Es necesario contar con las siguientes librerías instaladas:
 * `beautifulsoup4` & `lxml`: Extracción y parseo de HTML.
 * `python-dotenv`: Manejo de variables de entorno.
 
+Estas librerias estan incluidas en `requirements.txt` y se pueden instalar directamente ejecutando
+
+```bash
+pip install -r requirements.txt
+```
+
 ### Pentaho Data Integration (PDI) 11.0+
 * **Java**: JDK 17 configurado.
 * **Driver JDBC**: El archivo `sqlite-jdbc.jar` debe estar presente en la carpeta `data-integration/lib`.
